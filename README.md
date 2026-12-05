@@ -14,11 +14,11 @@ x install slides
 
 ## Code insight
 
-Total: **2,099** lines of code across **42** files in the top 5 languages.
+Total: **2,111** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,840 | 175 | 264 | 24 |
+| Go | 1,852 | 177 | 266 | 24 |
 | Json | 206 | 0 | 0 | 2 |
 | Yaml | 47 | 0 | 10 | 1 |
 | Makefile | 6 | 0 | 2 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.9.0` (2022-09-13)
-- **Last commit**: 2026-07-08
+- **Last commit**: 2026-12-04
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 11,717 · **Forks**: 319 · **Open issues**: 134 · **Contributors**: 36
+- **Stars**: 11,719 · **Forks**: 320 · **Open issues**: 134 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 122 · **Open PRs**: 28 · **Closed issues**: 82 · **Open issues**: 52 · **Commits**: 255
+- **Releases**: 17 · **Merged PRs**: 123 · **Open PRs**: 28 · **Closed issues**: 82 · **Open issues**: 52 · **Commits**: 256
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 3 | 0 | 0 | 1 |
-| 360d | 2025-12-09 | 0 | 0 | 6 | 0 | 1 | 1 |
-| last720d | 2024-12-14 | 0 | 0 | 8 | 1 | 6 | 1 |
+| 30d | 2026-11-05 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-06 | 0 | 1 | 2 | 0 | 0 | 1 |
+| 90d | 2026-09-06 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last180d | 2026-06-08 | 0 | 1 | 3 | 0 | 0 | 2 |
+| 360d | 2025-12-10 | 0 | 1 | 6 | 0 | 1 | 2 |
+| last720d | 2024-12-15 | 0 | 1 | 8 | 1 | 6 | 2 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for slides lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:05:57Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:47:49Z._
