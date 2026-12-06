@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,719 · **Forks**: 320 · **Open issues**: 134 · **Contributors**: 37
+- **Stars**: 11,721 · **Forks**: 321 · **Open issues**: 134 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 123 · **Open PRs**: 28 · **Closed issues**: 82 · **Open issues**: 52 · **Commits**: 256
+- **Releases**: 17 · **Merged PRs**: 123 · **Open PRs**: 29 · **Closed issues**: 82 · **Open issues**: 52 · **Commits**: 256
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last60d | 2026-10-06 | 0 | 1 | 2 | 0 | 0 | 1 |
-| 90d | 2026-09-06 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last180d | 2026-06-08 | 0 | 1 | 3 | 0 | 0 | 2 |
-| 360d | 2025-12-10 | 0 | 1 | 6 | 0 | 1 | 2 |
-| last720d | 2024-12-15 | 0 | 1 | 8 | 1 | 6 | 2 |
+| 30d | 2026-11-06 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-07 | 0 | 1 | 3 | 0 | 0 | 1 |
+| 90d | 2026-09-07 | 0 | 1 | 4 | 0 | 0 | 1 |
+| last180d | 2026-06-09 | 0 | 1 | 4 | 0 | 0 | 2 |
+| 360d | 2025-12-11 | 0 | 1 | 7 | 0 | 1 | 2 |
+| last720d | 2024-12-16 | 0 | 1 | 9 | 1 | 6 | 2 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for slides lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:47:49Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:42:28Z._
